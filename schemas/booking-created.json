@@ -1,0 +1,10 @@
+{
+  "$id": "https://example.test/schemas/booking-created.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["bookingid", "booking"],
+  "properties": {
+    "bookingid": { "type": "integer", "minimum": 1 },
+    "booking": { "$ref": "booking.json" }
+  }
+}
